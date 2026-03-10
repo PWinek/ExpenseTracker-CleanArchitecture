@@ -1,0 +1,9 @@
+Amount,Currency,Date,Category,Description
+120.50,PLN,2026-03-01T10:00:00Z,Food,Groceries at Biedronka
+45.00,PLN,2026-03-02T15:30:00Z,Transport,Uber ride
+200.00,USD,2026-03-03T09:15:00Z,Software,GitHub Subscription
+15.99,PLN,2026-03-04T18:45:00Z,Entertainment,Netflix
+350.00,PLN,2026-03-05T12:00:00Z,Utilities,Electricity Bill
+80.00,PLN,2026-03-06T19:20:00Z,Food,Dinner at restaurant
+30.50,PLN,2026-03-07T08:10:00Z,Transport,Train ticket
+1200.00,PLN,2026-03-08T14:00:00Z,Housing,Rent

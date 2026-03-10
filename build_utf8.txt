@@ -1,0 +1,29 @@
+﻿  Trwa okre┼Ťlanie projekt├│w do przywr├│cenia...
+  Przywr├│cono element c:\mocked\ExpenseTracker\ExpenseTracker.Core\ExpenseTracker.Core.csproj (w 218 ms).
+  Przywr├│cono element c:\mocked\ExpenseTracker\ExpenseTracker.Application\ExpenseTracker.Application.csproj (w 556 ms).
+  Przywr├│cono element c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj (w 556 ms).
+  Przywr├│cono element c:\mocked\ExpenseTracker\ExpenseTracker.Api\ExpenseTracker.Api.csproj (w 557 ms).
+  Przywr├│cono element c:\mocked\ExpenseTracker\ExpenseTracker.Tests\ExpenseTracker.Tests.csproj (w 699 ms).
+  ExpenseTracker.Core -> c:\mocked\ExpenseTracker\ExpenseTracker.Core\bin\Debug\net8.0\ExpenseTracker.Core.dll
+  ExpenseTracker.Application -> c:\mocked\ExpenseTracker\ExpenseTracker.Application\bin\Debug\net8.0\ExpenseTracker.Application.dll
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(1,17): error CS0234: Typ lub przestrze┼ä nazw ÔÇ×EntityFrameworkCoreÔÇŁ nie wyst─Öpuje w przestrzeni nazw ÔÇ×MicrosoftÔÇŁ (czy nie brakuje odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\Repositories\ExpenseRepository.cs(5,17): error CS0234: Typ lub przestrze┼ä nazw ÔÇ×EntityFrameworkCoreÔÇŁ nie wyst─Öpuje w przestrzeni nazw ÔÇ×MicrosoftÔÇŁ (czy nie brakuje odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\DependencyInjection.cs(1,17): error CS0234: Typ lub przestrze┼ä nazw ÔÇ×EntityFrameworkCoreÔÇŁ nie wyst─Öpuje w przestrzeni nazw ÔÇ×MicrosoftÔÇŁ (czy nie brakuje odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(6,37): error CS0246: Nie mo┼╝na znale┼║─ç nazwy typu lub przestrzeni nazw ÔÇ×DbContextÔÇŁ (brak dyrektywy using lub odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(8,33): error CS0246: Nie mo┼╝na znale┼║─ç nazwy typu lub przestrzeni nazw ÔÇ×DbContextOptions<>ÔÇŁ (brak dyrektywy using lub odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(10,12): error CS0246: Nie mo┼╝na znale┼║─ç nazwy typu lub przestrzeni nazw ÔÇ×DbSet<>ÔÇŁ (brak dyrektywy using lub odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(12,45): error CS0246: Nie mo┼╝na znale┼║─ç nazwy typu lub przestrzeni nazw ÔÇ×ModelBuilderÔÇŁ (brak dyrektywy using lub odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+
+Kompilacja NIE POWIOD┼üA SI─ś.
+
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(1,17): error CS0234: Typ lub przestrze┼ä nazw ÔÇ×EntityFrameworkCoreÔÇŁ nie wyst─Öpuje w przestrzeni nazw ÔÇ×MicrosoftÔÇŁ (czy nie brakuje odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\Repositories\ExpenseRepository.cs(5,17): error CS0234: Typ lub przestrze┼ä nazw ÔÇ×EntityFrameworkCoreÔÇŁ nie wyst─Öpuje w przestrzeni nazw ÔÇ×MicrosoftÔÇŁ (czy nie brakuje odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\DependencyInjection.cs(1,17): error CS0234: Typ lub przestrze┼ä nazw ÔÇ×EntityFrameworkCoreÔÇŁ nie wyst─Öpuje w przestrzeni nazw ÔÇ×MicrosoftÔÇŁ (czy nie brakuje odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(6,37): error CS0246: Nie mo┼╝na znale┼║─ç nazwy typu lub przestrzeni nazw ÔÇ×DbContextÔÇŁ (brak dyrektywy using lub odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(8,33): error CS0246: Nie mo┼╝na znale┼║─ç nazwy typu lub przestrzeni nazw ÔÇ×DbContextOptions<>ÔÇŁ (brak dyrektywy using lub odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(10,12): error CS0246: Nie mo┼╝na znale┼║─ç nazwy typu lub przestrzeni nazw ÔÇ×DbSet<>ÔÇŁ (brak dyrektywy using lub odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(12,45): error CS0246: Nie mo┼╝na znale┼║─ç nazwy typu lub przestrzeni nazw ÔÇ×ModelBuilderÔÇŁ (brak dyrektywy using lub odwo┼éania do zestawu?) [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+    Ostrze┼╝enia: 0
+    Liczba b┼é─Öd├│w: 7
+
+Czas, kt├│ry up┼éyn─ů┼é: 00:00:04.91

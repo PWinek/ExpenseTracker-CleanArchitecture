@@ -1,0 +1,17 @@
+  Trwa okre??lanie projekt??w do przywr??cenia...
+  Przywr??cono element c:\mocked\ExpenseTracker\ExpenseTracker.Core\ExpenseTracker.Core.csproj (w 221 ms).
+  Przywr??cono element c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj (w 606 ms).
+  Przywr??cono element C:\mocked\ExpenseTracker\ExpenseTracker.Api\ExpenseTracker.Api.csproj (w 612 ms).
+  Przywr??cono element c:\mocked\ExpenseTracker\ExpenseTracker.Application\ExpenseTracker.Application.csproj (w 592 ms).
+  Przywr??cono element c:\mocked\ExpenseTracker\ExpenseTracker.Tests\ExpenseTracker.Tests.csproj (w 757 ms).
+  ExpenseTracker.Core -> c:\mocked\ExpenseTracker\ExpenseTracker.Core\bin\Debug\net8.0\ExpenseTracker.Core.dll
+  ExpenseTracker.Application -> c:\mocked\ExpenseTracker\ExpenseTracker.Application\bin\Debug\net8.0\ExpenseTracker.Application.dll
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(19,45): error CS1061: Element ???PropertyBuilder<decimal>??? nie zawiera definicji ???HasColumnType??? i nie odnaleziono dost??pnej metody rozszerzenia ???HasColumnType???, kt??ra przyjmuje pierwszy argument typu ???PropertyBuilder<decimal>??? (czy nie brakuje dyrektywy using lub odwo??ania do zestawu?). [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+
+Kompilacja NIE POWIOD??A SI??.
+
+c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\Data\ApplicationDbContext.cs(19,45): error CS1061: Element ???PropertyBuilder<decimal>??? nie zawiera definicji ???HasColumnType??? i nie odnaleziono dost??pnej metody rozszerzenia ???HasColumnType???, kt??ra przyjmuje pierwszy argument typu ???PropertyBuilder<decimal>??? (czy nie brakuje dyrektywy using lub odwo??ania do zestawu?). [c:\mocked\ExpenseTracker\ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj]
+    Ostrze??enia: 0
+    Liczba b????d??w: 1
+
+Czas, kt??ry up??yn????: 00:00:04.56
